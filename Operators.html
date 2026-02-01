@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Operators</title>
+</head>
+<body>
+
+<script>
+    var a = 17;
+    var b = 3;
+    var c;
+
+    // Addition
+    c = a + b;
+    c++; c++; c--; c++; c--; c++;
+    console.log("Addition Result:", c);
+
+    // Subtraction
+    c = a - b;
+    c++; c++; c--; c++; c--; c++;
+    console.log("Subtraction Result:", c);
+
+    // Division
+    c = a / b;
+    c++; c++; c--; c++; c--; c++;
+    console.log("Division Result:", c);
+
+    // Multiplication
+    c = a * b;
+    c++; c++; c--; c++; c--; c++;
+    console.log("Multiplication Result:", c);
+
+    // Modulus
+    c = a % b;
+    c++; c++; c--; c++; c--; c++;
+    console.log("Modulus Result:", c);
+
+    // Power
+    c = a ** b;
+    c++; c++; c--; c++; c--; c++;
+    console.log("Power Result:", c);
+
+</script>
+
+
+
+<script>
+    // Assignment Operators Example
+
+    var x, y;
+
+    // += Operator
+    x = 10;
+    y = 3;
+    x += y;   // x = x + y
+    console.log("+= Result:", x); // 13
+    console.log("y:", y);         // 3
+
+    // -= Operator
+    x = 10;
+    y = 9;
+    x -= y;   // x = x - y
+    console.log("-= Result:", x); // 1
+    console.log("y:", y);         // 9
+
+    // *= Operator
+    x = 10;
+    y = 4;
+    x *= y;   // x = x * y
+    console.log("*= Result:", x); // 40
+    console.log("y:", y);         // 4
+
+    // /= Operator
+    x = 10;
+    y = 8;
+    x /= y;   // x = x / y
+    console.log("/= Result:", x); // 1.25
+    console.log("y:", y);         // 8
+
+    // %= Operator
+    x = 10;
+    y = 5;
+    x %= y;   // x = x % y
+    console.log("%= Result:", x); // 0
+    console.log("y:", y);         // 5
+</script>
+
+
+
+<script>
+    // == (Equal to)
+    var p = 10;
+    var q = 10;
+    if (p == q) {
+        console.log("== : true");   // 10 == 10
+    } else {
+        console.log("== : false");
+    }
+
+    // === (Strict equal to)
+    var p = 10;
+    var q = 10;
+    if (p === q) {
+        console.log("=== : true");  // value + type same
+    } else {
+        console.log("=== : false");
+    }
+
+    // != (Not equal to)
+    var p = 10;
+    var q = 5;
+    if (p != q) {
+        console.log("!= : true");   // 10 != 5
+    } else {
+        console.log("!= : false");
+    }
+
+    // !== (Strict not equal to)
+    var p = 10;
+    var q = "10";
+    if (p !== q) {
+        console.log("!== : true");  // number !== string
+    } else {
+        console.log("!== : false");
+    }
+
+    // > (Greater than)
+    var p = 20;
+    var q = 10;
+    if (p > q) {
+        console.log("> : true");    // 20 > 10
+    } else {
+        console.log("> : false");
+    }
+
+    // < (Less than)
+    var p = 5;
+    var q = 10;
+    if (p < q) {
+        console.log("< : true");    // 5 < 10
+    } else {
+        console.log("< : false");
+    }
+
+    // >= (Greater than or equal to)
+    var p = 15;
+    var q = 15;
+    if (p >= q) {
+        console.log(">= : true");   // 15 >= 15
+    } else {
+        console.log(">= : false");
+    }
+
+    // <= (Less than or equal to)
+    var p = 8;
+    var q = 10;
+    if (p <= q) {
+        console.log("<= : true");   // 8 <= 10
+    } else {
+        console.log("<= : false");
+    }
+</script>
+
+
+<script>
+    // && (Logical AND)
+    // Example: 10 > 5  AND  5 < 10
+    var a = 10;
+    var b = 5;
+    if (a > 5 && b < 10) {
+        console.log("AND (&&) : true");   // true && true
+    } else {
+        console.log("AND (&&) : false");
+    }
+
+    // || (Logical OR)
+    // Example: 10 < 5  OR  5 < 10
+    var a = 10;
+    var b = 5;
+    if (a < 5 || b < 10) {
+        console.log("OR (||) : true");    // false || true
+    } else {
+        console.log("OR (||) : false");
+    }
+
+    // ! (Logical NOT)
+    // Example: NOT (10 > 5)
+    var a = 10;
+    if (!(a > 5)) {
+        console.log("NOT (!) : true");    // !(true) → false
+    } else {
+        console.log("NOT (!) : false");
+    }
+
+
+</script>
+
+
+<script>
+
+    // Ternary Operator
+    let marks = 35;
+
+    let result = (marks >= 35) ? "Pass" : "Fail";
+
+    console.log(result);
+</script>
+
+
+</body>
+</html>
