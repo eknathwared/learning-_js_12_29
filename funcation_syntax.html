@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Function Examples</title>
+</head>
+<body>
+
+<script>
+    /*
+    ================================
+    1) Normal Function (No Parameter)
+    ================================
+
+    Syntax:
+    function functionName() {
+        // code
+    }
+    */
+
+    function hello() {
+        document.write("Hello! This is a normal function example.<br>");
+    }
+
+    // Function calling
+    hello();
+    hello();
+    hello();
+</script>
+
+<hr>
+
+<script>
+    /*
+    ================================
+    2) Function with Parameters
+    ================================
+
+    Syntax:
+    function functionName(param1, param2) {
+        // code using parameters
+    }
+    */
+
+    function sum(a, b) {
+        document.write("Sum is: " + (a + b) + "<br>");
+    }
+
+    // Function calling with arguments
+    sum(10, 5);
+    sum(10, 52);
+    sum(10, 12);
+    sum(10, 33);
+</script>
+
+<hr>
+
+<script>
+    /*
+    ================================
+    3) Arrow Function
+    ================================
+
+    Syntax:
+    const functionName = (param1, param2) => {
+        // code
+    }
+    */
+
+    const sum1 = (x, y) => {
+        return x + y;
+    };
+
+    // Arrow function calling
+    document.write("Arrow Function Sum: " + sum1(20, 30) + "<br>");
+</script>
+
+<hr>
+
+<script>
+    /*
+    ================================
+    4) Arrow Function (Short Syntax)
+    ================================
+
+    Syntax:
+    const functionName = (a, b) => a + b;
+    */
+
+    const sum2 = (a, b) => a + b;
+
+    document.write("Short Arrow Function Sum: " + sum2(5, 7));
+</script>
+
+</body>
+</html>

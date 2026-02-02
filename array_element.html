@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // array modify and delete
+
+        var a = ["Eknath",22,"male","vaishuu"];
+        document.write(a,"<br>");
+        a[1]=23;
+        document.write(a,"<br>");
+
+    </script>
+    <script>
+    // Names array
+    var names = ["Eknath", "Tanay", "Amit", "Vaishu", "Rahul"];
+
+    // Original Array
+    document.write("<h3>Original Names</h3>");
+    document.write("<p>" + names + "</p>");
+
+    // Sorting (A to Z)
+    var sortedNames = [...names].sort();
+    document.write("<h3>Sorted Names (A to Z)</h3>");
+    document.write("<p>" + sortedNames + "</p>");
+
+    // Reverse (Z to A)
+    var reverseNames = [...sortedNames].reverse();
+    document.write("<h3>Reverse Names (Z to A)</h3>");
+    document.write("<p>" + reverseNames + "</p>");
+</script>
+
+<script>
+    // Initial array
+    var c = ["Sahil", "Arbaj", "Neha", "Sukanya", "Pallavi", "Eknath", "Yogesh"];
+
+    // Original array
+    document.write("Original Array: " + c + "<br>");
+
+    // Pop last 3 elements
+    c.pop();
+    c.pop();
+    c.pop();
+
+    document.write("After Pop (3 elements removed): " + c + "<br>");
+
+    // Push new elements
+    c.push("Yogeswhar");
+    c.push("Vibhav");
+    c.push("Kanhei");
+
+    document.write("After Push (3 elements added): " + c + "<br>");
+
+    // Optional: console.log for checking
+    console.log("Final Array:", c);
+</script>
+
+
+<script>
+    var d = ["Sahil", "Arbaj", "Neha", "Sukanya", "Pallavi", "Eknath", "Yogesh"];
+    document.write(d,"<br>");
+    d.shift();
+    d.shift();
+    d.shift();
+
+     document.write(d,"<br>");
+</script>
+<script>
+    var a = ["Sahil", "Arbaj", "Neha", "Sukanya" ];
+    var b = ["Pallavi", "Eknath", "Yogesh"];
+    var x=["mayur","gaurav","pranali","chandani"];
+    var c=a.concat(b ,x);
+    document.write(c,"<br>");
+    var d = c.join("/");
+    document.write(d,"<br>");
+</script>
+</body>
+</html>
